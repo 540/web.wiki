@@ -1,10 +1,10 @@
 ####To do:
 - [ ] Link index and blog.
-- [ ] Link blog posts. (Paths)
+- [ ] Link blog and posts. (Paths)
 - [ ] Post excerpt.
-- [ ] Paginación. 
+- [ ] Blog pagination. 
 - [ ] Assets (ASSETS).
-- [ ] Imágenes.
+- [ ] Minify images: Imagemin
 - [ ] Revisor links. (borken-link-checker).
 - [ ] Clean css: Minify css files.
 - [ ] Contact form.
@@ -12,5 +12,4 @@
 - [ ] Html minifier
 - [ ] Gulpsmith?
 - [ ] If?
-- [ ] Minify images: Imagemin
 - [ ] Blog pagination: paginate
