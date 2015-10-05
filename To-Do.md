@@ -1,5 +1,5 @@
 ####To do:
-- [ ]  Link index and blog.
+- [ ] Link index and blog.
 - Link blog posts. (Paths)
 - Post excerpt.
 - Paginación. 
