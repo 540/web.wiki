@@ -1,6 +1,6 @@
 ####To do:
 - [x] Link index and blog.
-- [ ] Link blog and posts. (Paths)
+- [x] Link blog and posts. (Paths)
 - [ ] Post excerpt.
 - [ ] Blog pagination. 
 - [ ] Assets (ASSETS).
