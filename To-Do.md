@@ -1,15 +1,13 @@
 ####To do:
 - [x] Link index and blog.
 - [x] Link blog and posts. (Paths)
-- [ ] Post excerpt.
-- [ ] Blog pagination. 
+- [x] Blog pagination. 
 - [ ] Assets (ASSETS).
 - [ ] Minify images: Imagemin
-- [ ] Revisor links. (borken-link-checker).
+- [ ] Revisor links. (broken-link-checker).
 - [ ] Clean css: Minify css files.
 - [ ] Contact form.
 - [ ] SASS
 - [ ] Html minifier
 - [ ] Gulpsmith?
 - [ ] If?
-- [ ] Blog pagination: paginate
