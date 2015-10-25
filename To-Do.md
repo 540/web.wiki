@@ -2,12 +2,11 @@
 - [x] Link index and blog.
 - [x] Link blog and posts. (Paths)
 - [x] Blog pagination. 
-- [ ] Assets (ASSETS).
+- [x] Assets (ASSETS).
 - [ ] Minify images: Imagemin
 - [ ] Revisor links. (broken-link-checker).
 - [ ] Clean css: Minify css files.
-- [ ] Contact form.
-- [ ] SASS
+- [x] Contact form.
+- [x] SASS
 - [ ] Html minifier
 - [ ] Gulpsmith?
-- [ ] If?
