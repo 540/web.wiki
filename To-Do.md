@@ -10,3 +10,4 @@
 - [x] SASS
 - [ ] Html minifier
 - [ ] Snipets (Metalsmith snipets).
+- [ ] Cookies (https://github.com/silktide/cookieconsent)
