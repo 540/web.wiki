@@ -5,8 +5,8 @@
 - [x] Assets (ASSETS).
 - [ ] Minify images: Imagemin
 - [ ] Revisor links. (broken-link-checker).
-- [ ] Clean css: Minify css files.
+- [ ] Clean css: Minify css files (metalsmith-uglify).
 - [x] Contact form.
 - [x] SASS
 - [ ] Html minifier
-- [ ] Gulpsmith?
+- [ ] Snipets (Metalsmith snipets).
